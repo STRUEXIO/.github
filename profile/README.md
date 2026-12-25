@@ -1,18 +1,39 @@
-# STRUEX · Open-source tools for small teams
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/STRUEXIO/.github/main/profile/STRUEX-Wortmarke-fuer-dunklen-Grund.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/STRUEXIO/.github/main/profile/STRUEX-Wortmarke-fuer-hellen-Grund.svg">
+    <img alt="STRUEX" src="https://raw.githubusercontent.com/STRUEXIO/.github/main/profile/STRUEX-Wortmarke-fuer-hellen-Grund.svg" width="260">
+  </picture>
+</p>
 
-Choose a project, start with Docker Compose and keep your data on your own infrastructure. All four projects are available under AGPL-3.0-only.
+<h1 align="center">Open-source tools for small teams</h1>
 
-| Project | Try this first | Self-host | Join in |
+<p align="center">Plan projects, organize work, collect responses and sketch ideas together.<br>Run each app on your own server with Docker Compose.</p>
+
+## Choose a project
+
+All four projects are licensed under AGPL-3.0-only. Open a project for setup instructions or download its latest release.
+
+| Project | Try this first | Install | Community |
 | --- | --- | --- | --- |
-| [Werft](https://github.com/STRUEXIO/werft) | Plan a project, attach a file and check what a client can see. | [Latest release](https://github.com/STRUEXIO/werft/releases/latest) | [Discussions](https://github.com/STRUEXIO/werft/discussions) · [Contribute](https://github.com/STRUEXIO/werft/blob/main/CONTRIBUTING.md) |
-| [KaBa](https://github.com/STRUEXIO/kaba) | Turn a request into a Kanban card and review a file with a teammate. | [Latest release](https://github.com/STRUEXIO/kaba/releases/latest) | [Discussions](https://github.com/STRUEXIO/kaba/discussions) · [Contribute](https://github.com/STRUEXIO/kaba/blob/main/CONTRIBUTING.md) |
-| [FoBu](https://github.com/STRUEXIO/fobu) | Build a registration form with a conditional question and export the responses. | [Latest release](https://github.com/STRUEXIO/fobu/releases/latest) | [Discussions](https://github.com/STRUEXIO/fobu/discussions) · [Contribute](https://github.com/STRUEXIO/fobu/blob/main/CONTRIBUTING.md) |
-| [WiBo](https://github.com/STRUEXIO/wibo) | Invite a guest to a whiteboard and vote on ideas together. | [Latest release](https://github.com/STRUEXIO/wibo/releases/latest) | [Discussions](https://github.com/STRUEXIO/wibo/discussions) · [Contribute](https://github.com/STRUEXIO/wibo/blob/main/CONTRIBUTING.md) |
+| **[Werft](https://github.com/STRUEXIO/werft)** | Plan a project and check the client view. | [Release](https://github.com/STRUEXIO/werft/releases/latest) | [Discuss](https://github.com/STRUEXIO/werft/discussions) · [Contribute](https://github.com/STRUEXIO/werft/blob/main/CONTRIBUTING.md) |
+| **[KaBa](https://github.com/STRUEXIO/kaba)** | Review a file together on a Kanban card. | [Release](https://github.com/STRUEXIO/kaba/releases/latest) | [Discuss](https://github.com/STRUEXIO/kaba/discussions) · [Contribute](https://github.com/STRUEXIO/kaba/blob/main/CONTRIBUTING.md) |
+| **[FoBu](https://github.com/STRUEXIO/fobu)** | Create a registration form and export responses. | [Release](https://github.com/STRUEXIO/fobu/releases/latest) | [Discuss](https://github.com/STRUEXIO/fobu/discussions) · [Contribute](https://github.com/STRUEXIO/fobu/blob/main/CONTRIBUTING.md) |
+| **[WiBo](https://github.com/STRUEXIO/wibo)** | Invite a guest and vote on a whiteboard. | [Release](https://github.com/STRUEXIO/wibo/releases/latest) | [Discuss](https://github.com/STRUEXIO/wibo/discussions) · [Contribute](https://github.com/STRUEXIO/wibo/blob/main/CONTRIBUTING.md) |
 
-## Help make the first ten minutes easier
+## Help improve the first ten minutes
 
-Start with the README in your chosen project. Tell us in Discussions which step was confusing, what you tried and which release and platform you used. Remove credentials, hostnames and private data first.
+**Just installed an app?** Share the step that took the longest in its discussion thread. Mention your platform and release, and leave out credentials, private URLs and personal data.
 
-A clearer setup step, a reproducible bug report or a regression test makes a great first contribution. [Find a first issue](https://github.com/issues?q=org%3ASTRUEXIO+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or suggest a small improvement. For security concerns, follow the project's SECURITY.md privately.
+**Looking for a first contribution?** Try one of these small documentation tasks. Check the issue before starting and follow the project's contribution guide.
 
-Prefer to have someone run the service for you? [Managed hosting is available from STRUEX](https://struex.com).
+- [Werft · Check the guest view](https://github.com/STRUEXIO/werft/issues/1)
+- [KaBa · Walk through a file review](https://github.com/STRUEXIO/kaba/issues/1)
+- [FoBu · Verify a conditional form export](https://github.com/STRUEXIO/fobu/issues/1)
+- [WiBo · Test guest voting in two browsers](https://github.com/STRUEXIO/wibo/issues/1)
+
+For security reports, use the private channel in the project's SECURITY.md.
+
+---
+
+Prefer to have someone run the service for you? [Managed hosting by STRUEX](https://struex.com).
